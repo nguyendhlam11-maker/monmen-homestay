@@ -1,0 +1,16 @@
+ẨN / MỞ CƠ SỞ
+
+1. website/site-config.js điều khiển phần hiển thị:
+   hiddenBranches: ['binh-khiem'] — ẩn Nguyễn Bỉnh Khiêm.
+   pausedBranches: [...] — hiển thị nhưng không cho chọn đặt.
+
+2. google-apps-script/MonMenCalendar.gs:
+   MONMEN_CLOSED_BRANCHES là danh sách chặn ở máy chủ.
+   Khi đóng cơ sở, thêm mã vào danh sách này để khách không thể bỏ qua chặn giao diện.
+   Khi mở lại, bỏ mã ở cả danh sách giao diện và máy chủ.
+
+3. Chạy monmenSetupCalendars khi mở thêm phòng chưa có lịch.
+   Cập nhật phiên bản triển khai Apps Script và deploy lại website + Functions.
+   Không xóa các ID lịch cũ hoặc thay mã phòng đã dùng.
+
+Hướng dẫn đầy đủ ở ../docs/HUONG_DAN_CAI_DAT.md.

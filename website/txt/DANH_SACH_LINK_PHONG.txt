@@ -1,0 +1,43 @@
+DANH SACH LINK PHONG DANG HOAT DONG - MONMEN V7
+===================================================
+
+MO LINK TRUC TIEP TRONG TRINH DUYET KHI DA DEPLOY V7:
+
+Clause Room | No.201 | Tran Dai Nghia
+https://monmenhomestay.netlify.app/?room=clause
+
+Vinyl Room | No.301 | Tran Dai Nghia
+https://monmenhomestay.netlify.app/?room=vinyl
+
+Midori Room | No.401 | Cau Giay
+https://monmenhomestay.netlify.app/?room=cau-giay-401
+
+Sherry Room | No.402 | Cau Giay
+https://monmenhomestay.netlify.app/?room=cau-giay-402
+
+Bourbon Room | No.501 | Cau Giay
+https://monmenhomestay.netlify.app/?room=cau-giay-501
+
+Spritez Room | No.502 | Cau Giay
+https://monmenhomestay.netlify.app/?room=cau-giay-502
+
+Arcade Group Room | No.601 | Cau Giay
+https://monmenhomestay.netlify.app/?room=cau-giay-601
+
+Sunset Room | No.701 | Cau Giay
+https://monmenhomestay.netlify.app/?room=cau-giay-701
+
+Bali Room | No.303 | Hoan Kiem
+https://monmenhomestay.netlify.app/?room=hoan-kiem-303
+
+HoiAn Room | No.403 | Hoan Kiem
+https://monmenhomestay.netlify.app/?room=hoan-kiem-403
+
+DANG TAM KHOA - KHONG CHIA SE LINK CHI TIET/BOOKING:
+- Dreamy Room (35 Nguyen Binh Khiem)
+- Refined Room (35 Nguyen Binh Khiem)
+- Playful Room (35 Nguyen Binh Khiem)
+- Thoughtful Room (35 Nguyen Binh Khiem)
+
+Lien ket phong da khoa duoc chuyen ve danh sach phong kem thong bao,
+khong mo trang chi tiet. Thong tin cac phong van co trong du lieu.

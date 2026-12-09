@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#5c2f24" />
+    <meta name="description" content="MonMen Homestay — phòng nghỉ có cá tính, bảng giá rõ ràng, đặt phòng thuận tiện." />
+    <title>MonMen Homestay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+            href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+            rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/styles.css?v=20261118-full-8-hidden-branch" />
+</head>
+<body>
+<a class="skip-link" href="#main">Đi tới nội dung chính</a>
+
+<header class="site-header" id="top">
+    <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="MonMen Homestay - Trang chủ">
+            <img class="brand-logo" src="assets/logo/logo.PNG" alt="MonMen Homestay">
+            <span>
+          <strong>MonMen</strong>
+          <small>Homestay</small>
+        </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Điều hướng chính">
+            <a href="#rooms">Phòng</a>
+            <a href="#branches">Cơ sở</a>
+            <a href="#rules">Nội quy</a>
+        </nav>
+
+        <a class="btn btn-sm btn-primary desktop-book" href="booking.html">
+            Đặt phòng
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Mở menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="#rooms">Phòng</a>
+        <a href="#branches">Cơ sở</a>
+        <a href="#rules">Nội quy</a>
+        <a href="booking.html">Đặt phòng</a>
+    </div>
+</header>
+
+<main id="main">
+    <section class="hero">
+        <div class="hero-orb hero-orb-a" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-b" aria-hidden="true"></div>
+        <div class="container hero-grid">
+            <div class="hero-copy reveal">
+                <p class="eyebrow">A little home, a little escape</p>
+                <h1 class="hero-title">
+                    <span class="hero-brand">MonMen</span>
+
+                    <span class="hero-tagline">
+        Len lỏi<br>
+        theo từng<br>
+        thói quen.
+    </span>
+                </h1>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#rooms">Khám phá phòng</a>
+                    <a class="btn btn-ghost" href="#booking">Hướng dẫn đặt phòng</a>
+                </div>
+                <div class="hero-meta" aria-label="Thông tin nhanh">
+                    <span><b data-site-stat="branches">03</b> cơ sở</span>
+                    <span><b data-site-stat="rooms">9</b> phòng</span>
+                    <span><b data-site-stat="tiers">5</b> hạng phòng</span>
+                </div>
+            </div>
+
+            <div class="hero-showcase reveal delay-1" aria-label="Minh hoạ các phong cách phòng">
+                <article class="mood-card mood-main">
+                    <span>Suite</span>
+                    <h2 data-showcase-hidden="HoiAn" data-showcase-restored="Dreamy">HoiAn</h2>
+                    <p data-showcase-hidden="Warm • Natural • Cozy" data-showcase-restored="Soft • Bright • Cozy">Warm • Natural • Cozy</p>
+                </article>
+                <article class="mood-card mood-side mood-side-top">
+                    <span data-showcase-hidden="Premium" data-showcase-restored="Superior">Premium</span>
+                    <h3 data-showcase-hidden="Midori" data-showcase-restored="Playful">Midori</h3>
+                </article>
+                <article class="mood-card mood-side mood-side-bottom">
+                    <span>Superior</span>
+                    <h3>Clause</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-tight" id="branches">
+        <div class="container">
+            <div class="section-head reveal">
+                <div>
+                    <p class="eyebrow">Chọn cơ sở</p>
+                    <h2>Mỗi địa chỉ, một sắc thái riêng.</h2>
+                </div>
+            </div>
+
+            <div class="branch-grid">
+                <button class="branch-card active reveal" data-branch="all" type="button">
+                    <span class="branch-index">00</span>
+                    <strong>Tất cả phòng</strong>
+                    <small>Xem nhanh toàn bộ lựa chọn</small>
+                </button>
+                <button class="branch-card reveal delay-1" data-branch="dai-nghia" type="button">
+                    <span class="branch-index">01</span>
+                    <strong>166 Trần Đại Nghĩa</strong>
+                    <small>Superior &amp; Deluxe</small>
+                </button>
+                <button class="branch-card reveal delay-2" data-branch="binh-khiem" type="button" hidden>
+                    <span class="branch-index">02</span>
+                    <strong>35 Nguyễn Bỉnh Khiêm</strong>
+                    <small>4 phòng · 2 hạng phòng</small>
+                </button>
+                <button class="branch-card reveal delay-3" data-branch="cau-giay" type="button">
+                    <span class="branch-index">02</span>
+                    <strong>43 Doãn Kế Thiện · Cầu Giấy</strong>
+                    <small>6 phòng · 4 hạng phòng</small>
+                </button>
+                <button class="branch-card reveal delay-4" data-branch="hoan-kiem" type="button">
+                    <span class="branch-index">03</span>
+                    <strong>55 Hai Bà Trưng · Hoàn Kiếm</strong>
+                    <small>2 phòng Suite · Bali &amp; HoiAn</small>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="rooms">
+        <div class="container">
+            <div class="section-head reveal">
+                <div>
+                    <p class="eyebrow">Danh sách phòng</p>
+                    <h2>Chọn theo cảm xúc,<br>so giá trong vài giây.</h2>
+                </div>
+            </div>
+
+            <form id="room-search" class="room-search">
+                <div class="booking-field"><label for="search-date">Ngày nhận</label><input id="search-date" type="date" required></div>
+                <div class="booking-field">
+                    <label id="search-time-label" for="search-time-hour">Giờ nhận</label>
+                    <div class="booking-time-fields" role="group" aria-labelledby="search-time-label">
+                        <select id="search-time-hour" aria-label="Giờ nhận (00–23)" required>
+                            <option value="">Giờ</option>
+                            <option value="00">00</option>
+                            <option value="01">01</option>
+                            <option value="02">02</option>
+                            <option value="03">03</option>
+                            <option value="04">04</option>
+                            <option value="05">05</option>
+                            <option value="06">06</option>
+                            <option value="07">07</option>
+                            <option value="08">08</option>
+                            <option value="09">09</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="22">22</option>
+                            <option value="23">23</option>
+                        </select>
+                        <select id="search-time-minute" aria-label="Phút giờ nhận (00 hoặc 30)" required>
+                            <option value="">Phút</option>
+                            <option value="00">00</option>
+                            <option value="30">30</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="booking-field"><label for="search-end-date">Ngày trả</label><input id="search-end-date" type="date" required></div>
+                <div class="booking-field">
+                    <label id="search-end-time-label" for="search-end-time-hour">Giờ trả</label>
+                    <div class="booking-time-fields" role="group" aria-labelledby="search-end-time-label">
+                        <select id="search-end-time-hour" aria-label="Giờ trả (00–23)" required>
+                            <option value="">Giờ</option>
+                            <option value="00">00</option>
+                            <option value="01">01</option>
+                            <option value="02">02</option>
+                            <option value="03">03</option>
+                            <option value="04">04</option>
+                            <option value="05">05</option>
+                            <option value="06">06</option>
+                            <option value="07">07</option>
+                            <option value="08">08</option>
+                            <option value="09">09</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                            <option value="13">13</option>
+                            <option value="14">14</option>
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="22">22</option>
+                            <option value="23">23</option>
+                        </select>
+                        <select id="search-end-time-minute" aria-label="Phút giờ trả (00 hoặc 30)" required>
+                            <option value="">Phút</option>
+                            <option value="00">00</option>
+                            <option value="30">30</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="booking-field"><label for="search-guests">Số khách</label><input id="search-guests" type="number" min="1" step="1" value="2" required></div>
+                <button class="btn btn-primary" id="search-submit" type="submit">Tìm phòng trống</button>
+                <button class="btn btn-ghost" id="search-clear" type="button" hidden>Xóa bộ lọc ngày giờ</button>
+                <p id="search-status" class="booking-time-note" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="filter-row reveal" aria-label="Lọc hạng phòng">
+                <button class="filter-chip active" type="button" data-tier="all">Tất cả</button>
+                <button class="filter-chip" type="button" data-tier="standard">Standard</button>
+                <button class="filter-chip" type="button" data-tier="deluxe">Deluxe</button>
+                <button class="filter-chip" type="button" data-tier="superior">Superior</button>
+                <button class="filter-chip" type="button" data-tier="premium">Premium</button>
+                <button class="filter-chip" type="button" data-tier="suite">Suite</button>
+                <button class="filter-chip" type="button" data-tier="full-size-suite">Full-size Suite</button>
+            </div>
+
+            <p class="room-route-notice" id="room-route-notice" role="status" hidden>Không tìm thấy phòng từ đường dẫn này. Bạn vui lòng chọn lại phòng bên dưới.</p>
+
+            <div class="rooms-grid" id="rooms-grid" aria-live="polite"></div>
+        </div>
+    </section>
+
+
+    <section class="section" id="rules">
+        <div class="container">
+            <div class="section-head reveal">
+                <div>
+                    <p class="eyebrow">Nội quy homestay</p>
+                    <h2>Rõ ràng trước khi check-in.</h2>
+                </div>
+            </div>
+
+            <div class="rules-grid">
+
+                <article class="rule-card rule-card-full">
+
+                    <!-- 01 -->
+                    <section class="rule-section">
+
+                        <div class="rule-heading">
+                            <span class="rule-no">01</span>
+
+                            <h3>
+                                Thời gian lưu trú & số lượng khách
+                            </h3>
+                        </div>
+
+                        <ul>
+                            <li>
+                                Phạt <strong>200K</strong> nếu check-in sớm hoặc
+                                check-out muộn mà không báo trước.
+                            </li>
+
+                            <li>
+                                Không vượt quá số người đã khai báo;
+                                khách thêm cần báo trước.
+                            </li>
+
+                            <li>
+                                Không nhận người dưới <strong>18 tuổi</strong>.
+                            </li>
+                        </ul>
+
+                    </section>
+
+
+                    <div class="rule-divider"></div>
+
+
+                    <!-- 02 -->
+                    <section class="rule-section">
+
+                        <div class="rule-heading">
+                            <span class="rule-no">02</span>
+
+                            <h3>
+                                An ninh, trật tự & pháp luật
+                            </h3>
+                        </div>
+
+                        <ul>
+                            <li>
+                                Nghiêm cấm chất kích thích, mại dâm,
+                                vũ khí và chất cháy nổ.
+                            </li>
+
+                            <li>
+                                Không gây ồn hoặc phát thiết bị âm thanh lớn
+                                sau <strong>22:00</strong>.
+                            </li>
+
+                            <li>
+                                Tự bảo quản tài sản; mất chìa khóa/thẻ từ
+                                phạt <strong>200K</strong>.
+                            </li>
+                        </ul>
+
+                    </section>
+
+
+                    <div class="rule-divider"></div>
+
+
+                    <!-- 03 -->
+                    <section class="rule-section">
+
+                        <div class="rule-heading">
+                            <span class="rule-no">03</span>
+
+                            <h3>
+                                Vệ sinh & bảo quản tài sản
+                            </h3>
+                        </div>
+
+                        <ul>
+                            <li>
+                                Vui lòng vứt rác trước khi checkout.
+                            </li>
+
+                            <li>
+                                Phạt <strong>200K/lượt</strong> nếu để bừa bộn,
+                                xả rác hoặc không rửa bát.
+                            </li>
+
+                            <li>
+                                Không mang thú cưng và thực phẩm nặng mùi vào phòng.
+                            </li>
+
+                            <li>
+                                Tắt điều hòa/điện khi ra ngoài;
+                                không tự ý di chuyển nội thất trang trí.
+                            </li>
+
+                            <li>
+                                Làm hỏng, vỡ hoặc mất tài sản:
+                                bồi thường <strong>100% giá trị</strong>.
+                            </li>
+                        </ul>
+
+                    </section>
+
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+        <div class="container booking-grid">
+            <div class="booking-copy reveal">
+                <p class="eyebrow">Đặt phòng</p>
+                <h2>Một quy trình ngắn,<br>không để khách phải đoán.</h2>
+                <div class="step-list">
+                    <div class="step"><b>1</b><p>Chọn <strong>cơ sở</strong> và <strong>hạng phòng / tên phòng</strong> phù hợp.</p></div>
+                    <div class="step"><b>2</b><p>Thanh toán trước <strong>100% tổng tiền phòng</strong> theo mã QR của đơn. Hệ thống xác nhận phòng sau khi nhận đủ tiền và kiểm tra lại khung giờ.</p></div>
+                    <div class="step"><b>3</b><p>Gửi họ tên, số điện thoại, ảnh CCCD, ngày nhận/trả phòng và số lượng khách.</p></div>
+                </div>
+            </div>
+
+            <aside class="policy-card reveal delay-1">
+                <span class="policy-tag">Hoàn / huỷ</span>
+                <h3>Chính sách chính</h3>
+                <ul>
+                    <li>Huỷ trước <strong>7 ngày</strong> so với giờ check-in: hoàn 100% (trừ phí chuyển khoản nếu có).</li>
+                    <li>Trong vòng <strong>24 giờ</strong> hoặc trong cùng ngày: không hỗ trợ hoàn/huỷ.</li>
+                    <li>Tối đa <strong>2 người / 1 phòng</strong>; riêng <strong>Arcade Group Room (601)</strong> tại Cầu Giấy có gói dành cho <strong>3–8 người</strong>.</li>
+                    <li>Có thêm người: báo trước tối thiểu <strong>3 giờ</strong> trước check-in.</li>
+                    <li>Hỗ trợ đổi giờ khi báo trước <strong>3 ngày</strong>, tùy tình trạng phòng trống.</li>
+                </ul>
+                <div class="contact-box">
+                    <span>Hỗ trợ trực tiếp qua Zalo</span>
+                    <a href="https://zalo.me/0362131920" target="_blank" rel="noopener">
+                        0362 131 920
+                    </a>
+
+                    <a href="https://zalo.me/0823899901" target="_blank" rel="noopener">
+                        0823 899 901
+                    </a>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <section class="cta-strip">
+        <div class="container cta-inner reveal">
+            <div>
+                <p class="eyebrow">Ready for your stay?</p>
+                <h2>Chọn căn phòng hợp mood hôm nay.</h2>
+            </div>
+            <a class="btn btn-light" href="#rooms">Xem phòng</a>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div>
+            <a class="brand brand-footer" href="#top">
+                <img class="brand-logo" src="assets/logo/logo.PNG" alt="MonMen Homestay">
+                <span><strong>MonMen</strong><small>Homestay</small></span>
+            </a>
+            <p>Warm rooms. Clear prices. Easy stays.</p>
+        </div>
+        <div>
+            <strong>Cơ sở</strong>
+            <a href="#rooms">166 Trần Đại Nghĩa</a>
+            <a href="#rooms" data-select-branch="binh-khiem" data-branch-link="binh-khiem" hidden>35 Nguyễn Bỉnh Khiêm</a>
+            <a href="#branches">43 Doãn Kế Thiện · Cầu Giấy</a>
+            <a href="#rooms" data-select-branch="hoan-kiem">55 Hai Bà Trưng · Hoàn Kiếm</a>
+        </div>
+        <div>
+            <strong>Liên hệ</strong>
+            <a href="https://zalo.me/0362131920" target="_blank" rel="noopener">
+                0362 131 920
+            </a>
+
+            <a href="https://zalo.me/0823899901" target="_blank" rel="noopener">
+                0823 899 901
+            </a>
+        </div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> MonMen Homestay. Website concept V1.</div>
+</footer>
+
+<div class="mobile-bookbar">
+    <a href="#rooms">Xem phòng</a>
+    <a href="booking.html">Đặt phòng</a>
+</div>
+
+<div class="modal room-detail-modal" id="room-modal" inert aria-hidden="true" role="dialog" aria-modal="true" aria-label="Chi tiết phòng">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel room-detail-panel" role="document">
+        <button class="modal-close" type="button" data-close-modal aria-label="Đóng cửa sổ">×</button>
+
+        <header class="room-intro" id="modal-intro" hidden>
+            <span class="room-intro-tier" id="modal-room-tier"></span>
+            <h2 id="modal-room-name"></h2>
+            <p class="room-intro-address" id="modal-room-address"></p>
+            <p class="room-intro-description" id="modal-room-description"></p>
+        </header>
+
+        <div class="room-share-bar" aria-label="Chia sẻ phòng">
+            <label class="room-share-label" for="room-share-link">Link riêng của phòng</label>
+            <div class="room-share-controls">
+                <input id="room-share-link" class="room-share-link" type="text" readonly spellcheck="false" autocomplete="off" aria-describedby="room-share-status" />
+                <button id="room-copy-link" class="room-copy-link" type="button">Sao chép link</button>
+            </div>
+            <p id="room-share-status" class="room-share-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+
+        <section class="room-detail-hero">
+            <button class="room-poster-wrap" type="button" data-room-poster aria-label="Phóng to bảng thông tin phòng">
+                <img id="modal-image" src="" alt="" />
+            </button>
+        </section>
+
+        <div class="modal-content room-detail-content">
+            <section class="detail-block">
+                <div class="detail-section-head">
+                    <div>
+                        <p class="detail-kicker">Giá phòng</p>
+                        <h3>Bảng giá lưu trú</h3>
+                    </div>
+                    <span class="detail-mini-note">Giá theo thông tin hiện tại</span>
+                </div>
+                <div class="price-table-wrap detail-price-table-wrap">
+                    <table class="price-table detail-price-table">
+                        <thead>
+                        <tr><th>Khung giờ</th><th>T2–T5</th><th>T6–CN</th></tr>
+                        </thead>
+                        <tbody id="modal-prices"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="detail-block amenities-block">
+                <div class="detail-section-head">
+                    <div>
+                        <p class="detail-kicker">Tiện ích</p>
+                        <h3>Có sẵn trong phòng</h3>
+                    </div>
+                </div>
+                <div class="amenities detail-amenities" id="modal-amenities"></div>
+            </section>
+
+            <section class="detail-block gallery-block">
+                <div class="detail-section-head">
+                    <div>
+                        <p class="detail-kicker">Hình ảnh thực tế</p>
+                        <h3 id="gallery-heading">Gallery phòng</h3>
+                    </div>
+                    <span class="detail-mini-note" id="gallery-count"></span>
+                </div>
+                <div class="room-gallery" id="modal-gallery" aria-labelledby="gallery-heading"></div>
+            </section>
+
+            <div class="modal-actions detail-actions">
+                <a class="btn detail-call" href="tel:0362131920">Gọi đặt phòng</a>
+                <a class="btn detail-policy" href="#booking" data-close-modal>Xem chính sách</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="lightbox" id="image-lightbox" inert aria-hidden="true" role="dialog" aria-modal="true" aria-label="Xem ảnh phòng kích thước lớn">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <button class="lightbox-close" type="button" data-close-lightbox aria-label="Đóng ảnh">×</button>
+    <button class="lightbox-nav lightbox-prev" type="button" data-lightbox-prev aria-label="Ảnh trước">‹</button>
+    <figure class="lightbox-stage">
+        <img id="lightbox-image" src="" alt="" />
+        <figcaption>
+            <span id="lightbox-caption"></span>
+            <strong id="lightbox-counter"></strong>
+        </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" data-lightbox-next aria-label="Ảnh tiếp theo">›</button>
+</div>
+
+<script src="js/room-images.js"></script>
+<script src="js/amenity-icons.js?v=7"></script>
+<script src="js/site-config.js?v=8-hidden-branch"></script>
+<script src="js/pricing.js?v=20261118-full"></script>
+<script src="js/script.js?v=20261118-full"></script>
+<script src="js/room-search.js?v=20261119-24h"></script>
+</body>
+</html>

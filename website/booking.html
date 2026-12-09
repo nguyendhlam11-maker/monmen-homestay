@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+
+    <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1"
+    >
+
+    <meta
+            name="theme-color"
+            content="#5c2f24"
+    >
+
+    <meta
+            name="description"
+            content="Đặt phòng MonMen Homestay nhanh chóng qua Zalo."
+    >
+
+    <title>Đặt phòng | MonMen Homestay</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+            rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossorigin
+    >
+
+    <link
+            href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+            rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/styles.css?v=20261118-full">
+</head>
+
+<body class="booking-page">
+
+<!-- HEADER -->
+<header class="site-header">
+    <div class="container nav-wrap">
+
+        <a
+                class="brand"
+                href="index.html#top"
+                aria-label="Quay lại trang chủ MonMen Homestay"
+        >
+            <img
+                    class="brand-logo"
+                    src="assets/logo/logo.PNG"
+                    alt="MonMen Homestay"
+            >
+
+            <span>
+          <strong>MonMen</strong>
+          <small>Homestay</small>
+        </span>
+        </a>
+
+        <a
+                class="btn btn-sm booking-back-button"
+                href="index.html"
+        >
+            ← Trang chủ
+        </a>
+
+    </div>
+</header>
+
+<!-- MAIN -->
+<main>
+
+    <section class="booking-form-section">
+
+        <div class="container booking-form-layout">
+
+            <!-- NỘI DUNG BÊN TRÁI -->
+            <div class="booking-form-copy">
+
+                <p class="eyebrow">
+                    Đặt phòng
+                </p>
+
+                <h1>
+                    Chọn căn phòng<br>
+                    dành cho bạn.
+                </h1>
+
+                <p class="booking-intro">
+                    Chọn phòng và khung giờ để xem tổng tiền. Thanh toán trước 100% tiền phòng để hệ thống xác nhận đặt phòng.
+                </p>
+
+                <div class="booking-page-steps">
+
+                    <div class="booking-page-step">
+                        <span>1</span>
+
+                        <p>
+                            Chọn <strong>cơ sở</strong> và
+                            <strong>phòng</strong> bạn yêu thích.
+                        </p>
+                    </div>
+
+                    <div class="booking-page-step">
+                        <span>2</span>
+
+                        <p>
+                            Chọn <strong>ngày / giờ nhận phòng</strong> và
+                            <strong>ngày / giờ trả phòng</strong>.
+                        </p>
+                    </div>
+
+                    <div class="booking-page-step">
+                        <span>3</span>
+
+                        <p>
+                            Điền thông tin liên hệ và tải hai ảnh CCCD.
+                        </p>
+                    </div>
+
+                    <div class="booking-page-step">
+                        <span>4</span>
+
+                        <p>
+                            <strong>Gửi yêu cầu</strong>, quét QR thanh toán và chờ xác nhận trên trang. Bạn có thể sao chép nội dung để gửi qua Zalo.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- FORM BÊN PHẢI -->
+            <form
+                    class="booking-form-card"
+                    id="booking-form"
+                    novalidate
+            >
+
+                <div class="booking-form-heading">
+                    <p class="eyebrow">
+                        Thông tin đặt phòng
+                    </p>
+
+                    <h2>
+                        Bạn muốn ở phòng nào?
+                    </h2>
+                </div>
+
+                <div class="booking-fields">
+                    <div class="booking-honey" aria-hidden="true"><label for="booking-website">Website</label><input id="booking-website" type="text" autocomplete="off" tabindex="-1"></div>
+
+                    <!-- CƠ SỞ -->
+                    <div class="booking-field booking-field-full">
+                        <label for="booking-branch">
+                            Cơ sở
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <select
+                                id="booking-branch"
+                                name="branch"
+                                required
+                        >
+                            <option value="">
+                                Chọn cơ sở
+                            </option>
+
+                            <option value="dai-nghia">
+                                166 Trần Đại Nghĩa
+                            </option>
+
+                            <option value="binh-khiem" disabled hidden>
+                                35 Nguyễn Bỉnh Khiêm
+                            </option>
+                            <option value="cau-giay">
+                                43 Doãn Kế Thiện · Cầu Giấy
+                            </option>
+                            <option value="hoan-kiem">
+                                55 Hai Bà Trưng · Hoàn Kiếm
+                            </option>
+                        </select>
+
+                        <small class="field-error"></small>
+                    </div>
+
+                    <!-- PHÒNG -->
+                    <div class="booking-field booking-field-full">
+                        <label for="booking-room">
+                            Phòng
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <select
+                                id="booking-room"
+                                name="room"
+                                required
+                                disabled
+                        >
+                            <option value="">
+                                Vui lòng chọn cơ sở trước
+                            </option>
+                        </select>
+
+                        <small class="field-error"></small>
+                    </div>
+
+                    <div class="booking-field booking-field-full">
+                        <label for="booking-month">Xem lịch tháng</label>
+                        <input id="booking-month" type="month" aria-describedby="booking-calendar-status">
+                        <p id="booking-calendar-status" class="booking-time-note" role="status">Chọn phòng để xem ngày và giờ còn trống.</p>
+                        <button id="booking-calendar-refresh" class="btn btn-sm btn-ghost" type="button">Cập nhật lịch trống</button>
+                    </div>
+
+                    <!-- NGÀY NHẬN PHÒNG -->
+                    <div class="booking-field">
+                        <label for="booking-date">
+                            Ngày nhận phòng
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <select id="booking-date" name="date" required disabled><option value="">Chọn ngày còn phòng</option></select>
+
+                        <small class="field-error"></small>
+                    </div>
+
+
+                    <!-- GIỜ NHẬN PHÒNG -->
+                    <div class="booking-field">
+                        <label id="booking-time-label" for="booking-time-hour">
+                            Giờ nhận phòng
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <div class="booking-time-fields" role="group" aria-labelledby="booking-time-label">
+                            <select id="booking-time-hour" aria-label="Giờ nhận phòng" required>
+                                <option value="">Giờ</option>
+                            </select>
+                            <select id="booking-time-minute" aria-label="Phút nhận phòng" required>
+                                <option value="">Phút</option>
+                            </select>
+                        </div>
+
+                        <small class="field-error"></small>
+                    </div>
+
+
+                    <!-- NGÀY TRẢ PHÒNG -->
+                    <div class="booking-field">
+                        <label for="booking-checkout-date">
+                            Ngày trả phòng
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <select id="booking-checkout-date" name="checkoutDate" required disabled><option value="">Chọn ngày còn phòng</option></select>
+
+                        <small class="field-error"></small>
+                    </div>
+
+
+                    <!-- GIỜ TRẢ PHÒNG -->
+                    <div class="booking-field">
+                        <label id="booking-checkout-time-label" for="booking-checkout-time-hour">
+                            Giờ trả phòng
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <div class="booking-time-fields" role="group" aria-labelledby="booking-checkout-time-label">
+                            <select id="booking-checkout-time-hour" aria-label="Giờ trả phòng" required>
+                                <option value="">Giờ</option>
+                            </select>
+                            <select id="booking-checkout-time-minute" aria-label="Phút trả phòng" required>
+                                <option value="">Phút</option>
+                            </select>
+                        </div>
+
+                        <small class="field-error"></small>
+                    </div>
+
+                    <div class="booking-field booking-field-full">
+                        <p class="booking-time-note"></p>
+                    </div>
+
+                    <div id="booking-guests-field" class="booking-field booking-field-full">
+                        <label for="booking-guests">Số khách <span aria-hidden="true">*</span></label>
+                        <input id="booking-guests" type="number" min="1" step="1" value="2" required>
+                        <small class="field-error"></small>
+                    </div>
+
+                    <div class="booking-field booking-field-full">
+                        <p id="booking-availability" class="booking-time-note" role="status" hidden></p>
+                        <a id="booking-price-contact" class="btn btn-sm btn-ghost" href="https://zalo.me/0362131920" target="_blank" rel="noopener" hidden>Hỏi giá qua Zalo</a>
+                        <div id="booking-quote" class="booking-quote" aria-live="polite" hidden>
+                            <p id="booking-quote-package" class="booking-time-note"></p>
+                            <dl>
+                                <div><dt>Tổng tiền phòng</dt><dd id="booking-quote-total"></dd></div>
+                                <div><dt>Thanh toán trước (100%)</dt><dd id="booking-quote-deposit"></dd></div>
+                                <div><dt>Còn lại sau thanh toán</dt><dd id="booking-quote-balance"></dd></div>
+                            </dl>
+                        </div>
+                    </div>
+
+                    <!-- HỌ TÊN -->
+                    <div class="booking-field booking-field-full">
+                        <label for="booking-name">
+                            Họ và tên người đặt
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <input
+                                id="booking-name"
+                                name="name"
+                                type="text"
+                                autocomplete="name"
+                                placeholder="Ví dụ: Nguyễn Minh Anh"
+                                maxlength="80"
+                                required
+                        >
+
+                        <small class="field-error"></small>
+                    </div>
+
+                    <!-- SỐ ĐIỆN THOẠI -->
+                    <div class="booking-field booking-field-full">
+                        <label for="booking-phone">
+                            Số điện thoại
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <input
+                                id="booking-phone"
+                                name="phone"
+                                type="tel"
+                                inputmode="tel"
+                                autocomplete="tel"
+                                placeholder="Ví dụ: 0912 345 678"
+                                maxlength="15"
+                                required
+                        >
+
+                        <small class="field-error"></small>
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="booking-field booking-field-full">
+                        <label for="booking-email">
+                            Email
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <input
+                                id="booking-email"
+                                name="email"
+                                type="email"
+                                autocomplete="email"
+                                placeholder="Ví dụ: nguyenvana@gmail.com"
+                                maxlength="120"
+                                required
+                        >
+
+                        <small class="field-error"></small>
+                    </div>
+
+                    <!-- CCCD MẶT TRƯỚC -->
+                    <div class="booking-field booking-field-full">
+                        <label for="booking-id-front">
+                            CCCD — Mặt trước
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <input
+                                id="booking-id-front"
+                                name="idFront"
+                                type="file"
+                                accept="image/*"
+                                required
+                        >
+
+                        <small class="booking-file-note">
+                            Vui lòng tải ảnh rõ nét, nhìn đầy đủ 4 góc CCCD.
+                            Tối đa 5 MB.
+                        </small>
+
+                        <small class="field-error"></small>
+                    </div>
+
+
+                    <!-- CCCD MẶT SAU -->
+                    <div class="booking-field booking-field-full">
+                        <label for="booking-id-back">
+                            CCCD — Mặt sau
+                            <span aria-hidden="true">*</span>
+                        </label>
+
+                        <input
+                                id="booking-id-back"
+                                name="idBack"
+                                type="file"
+                                accept="image/*"
+                                required
+                        >
+
+                        <small class="booking-file-note">
+                            Vui lòng tải ảnh rõ nét, nhìn đầy đủ 4 góc CCCD.
+                            Tối đa 5 MB.
+                        </small>
+
+                        <small class="field-error"></small>
+                    </div>
+
+
+                    <!-- XÁC NHẬN -->
+                    <div class="booking-field booking-field-full booking-consent">
+                        <label class="booking-consent-label">
+                            <input
+                                    id="booking-privacy-consent"
+                                    type="checkbox"
+                                    required
+                            >
+
+                            <span>
+            Tôi đồng ý cung cấp thông tin và hình ảnh CCCD
+            cho MonMen để xác minh yêu cầu đặt phòng.
+        </span>
+                        </label>
+
+                        <small class="field-error"></small>
+                    </div>
+
+                    <!-- GHI CHÚ -->
+                    <div class="booking-field booking-field-full">
+                        <label for="booking-note">
+                            Ghi chú
+                            <small>Không bắt buộc</small>
+                        </label>
+
+                        <textarea
+                                id="booking-note"
+                                name="note"
+                                rows="4"
+                                maxlength="300"
+                                placeholder="Ví dụ: Mình muốn đặt combo 7 giờ..."
+                        ></textarea>
+                    </div>
+
+                </div>
+
+                <button
+                        class="btn btn-primary booking-submit-button"
+                        type="submit"
+                >
+                    Gửi yêu cầu đặt phòng
+                </button>
+
+                <p class="booking-form-note">
+                    Mã QR theo tổng tiền phòng của đơn và nội dung gửi qua Zalo sẽ hiện bên dưới. Khung giờ được xác nhận sau khi hệ thống nhận đủ tiền.
+                </p>
+
+                <div
+                        class="booking-status"
+                        id="booking-status"
+                        role="status"
+                        aria-live="polite"
+                        hidden
+                ></div>
+
+                <section id="booking-payment" class="booking-payment" aria-labelledby="payment-state" hidden>
+                    <p class="eyebrow">Thanh toán đặt phòng</p>
+                    <h3 id="payment-state" role="status" aria-live="polite"></h3>
+                    <p id="payment-summary" class="payment-summary"></p>
+                    <p class="payment-order">Mã đơn <strong id="payment-order-id"></strong></p>
+                    <p id="payment-room-price" hidden></p>
+                    <p id="payment-received"></p>
+                    <img id="payment-qr" width="260" height="260" alt="Mã QR thanh toán cho đơn này" referrerpolicy="no-referrer" hidden>
+                    <div id="payment-bank-details">
+                        <p class="payment-amount" id="payment-amount"></p>
+                        <p id="payment-account"></p>
+                        <p id="payment-name"></p>
+                        <p>Nội dung chuyển khoản <strong id="payment-transfer-code"></strong></p>
+                        <button id="payment-copy-code" class="btn btn-sm btn-ghost" type="button">Sao chép mã chuyển khoản</button>
+                        <p class="booking-time-note">Giữ đúng số tiền và mã nội dung. Kiểm tra tên người nhận trong ứng dụng ngân hàng trước khi chuyển.</p>
+                    </div>
+                    <p id="payment-clock" class="payment-clock"></p>
+                    <p id="payment-notice" class="payment-notice"></p>
+                    <p id="payment-connection" role="status"></p>
+                    <div class="booking-handoff-actions">
+                        <button id="payment-refresh" class="btn btn-sm btn-primary" type="button">Kiểm tra thanh toán</button>
+                        <button id="payment-new" class="btn btn-sm btn-ghost" type="button">Đổi thông tin đặt phòng</button>
+                    </div>
+                </section>
+
+                <div id="booking-handoff" class="booking-handoff booking-field" hidden>
+                    <label for="booking-handoff-message">Nội dung gửi qua Zalo</label>
+                    <textarea id="booking-handoff-message" rows="8" readonly></textarea>
+                    <p class="booking-time-note">Sao chép nội dung, sau đó mở Zalo, dán vào ô chat và gửi.</p>
+                    <div class="booking-handoff-actions">
+                        <button id="booking-copy-message" class="btn btn-sm btn-ghost" type="button">Sao chép nội dung</button>
+                        <a id="booking-open-zalo" class="btn btn-sm btn-primary" href="https://zalo.me/0362131920" target="_blank" rel="noopener">Gửi tin nhắn Zalo</a>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="js/site-config.js?v=8-hidden-branch"></script>
+<script src="js/pricing.js?v=20261118-full"></script>
+<script src="js/availability.js?v=20261119-24h"></script>
+<script src="js/booking.js?v=20261119-24h"></script>
+<script src="js/booking-calendar.js?v=20261119-24h"></script>
+</body>
+</html>
